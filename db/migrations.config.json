@@ -1,0 +1,9 @@
+{
+  "bootstrapFolder": "01_CreateDatabase",
+  "scriptFolders": [
+    "02_Tables",
+    "03_Indexes",
+    "04_Carga_Datos"
+  ],
+  "migrationsTable": "schema_migrations"
+}

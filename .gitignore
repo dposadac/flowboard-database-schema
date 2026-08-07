@@ -1,0 +1,28 @@
+# Variables de entorno locales — NUNCA versionar credenciales reales.
+# El unico archivo de entorno versionado es .env.example, que no lleva secretos.
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Salidas temporales
+*.log
+*.tmp
+
+.claude/
+.specify/
+.specs/
+
+CLAUDE.MD
+specs/
