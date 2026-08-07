@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS tareas (
     prioridad_id         UUID NOT NULL,
     usuario_id           UUID NOT NULL, -- responsable de la tarea
     columna_id           UUID NOT NULL,
-    orden                DECIMAL NOT NULL, -- ver NOTA arriba: agregado, no en el diagrama
+    orden                integer NOT NULL, -- ver NOTA arriba: agregado, no en el diagrama
     fecha_creacion       TIMESTAMPTZ NOT NULL DEFAULT now(),
     fecha_actualizacion  TIMESTAMPTZ NULL,
     CONSTRAINT fk_tareas_prioridad

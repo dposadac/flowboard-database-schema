@@ -5,7 +5,7 @@
 CREATE TABLE IF NOT EXISTS columnas (
     id                   UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     nombre               VARCHAR(100) NOT NULL,
-    orden                NUMERIC NOT NULL,
+    orden                integer NOT NULL,
     proyecto_id          UUID NOT NULL,
     fecha_creacion       TIMESTAMPTZ NOT NULL DEFAULT now(),
     fecha_actualizacion  TIMESTAMPTZ NULL,
